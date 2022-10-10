@@ -3,4 +3,5 @@ SweetSnek provides logging clients for both [Python 2](https://github.com/Brueba
 To get started with using the logging client, all you need to do is import it.
 
 `from honey_log.client.logging_client import LoggingClient`
+
 `logging_client = LoggingClient("SSH")`

@@ -1,0 +1,1 @@
+SweetSnek provides logging clients for both [Python 2](https://github.com/BruebachL/sweetSnek/blob/master/honey_log/client/logging_client2.py) and [Python 3](https://github.com/BruebachL/sweetSnek/blob/master/honey_log/client/logging_client.py).

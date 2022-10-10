@@ -9,3 +9,7 @@ To get started with using the logging client, all you need to do is import it.
 from there on, reporting an event is as simple as calling report_event() with an appropriate HoneyPotEvent.
 
 `nmap_submodule.report_event("tcp", HoneyPotTCPUDPEventContent(packet.src, packet.sport, packet.dport))`
+
+This event is then enqueued in the logging clients output buffer. This buffer is flushed every second and sent to the logging server.
+
+The logging server is the main way the framework should interact with **external** components. 

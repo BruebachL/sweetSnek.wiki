@@ -2,9 +2,10 @@ SweetSnek provides logging clients for both [Python 2](https://github.com/Brueba
 
 To get started with using the logging client, all you need to do is import it.
 
-`from honey_log.client.logging_client import LoggingClient`
-
-`logging_client = LoggingClient("SSH")`
+```Python
+from honey_log.client.logging_client import LoggingClient
+logging_client = LoggingClient("SSH")
+```
 
 from there on, reporting an event is as simple as calling report_event() with an appropriate HoneyPotEvent.
 
